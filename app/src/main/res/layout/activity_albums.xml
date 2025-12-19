@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    tools:context=".AlbumsActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ConstraintHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/HeaderPopular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/header_album"
+            android:textColor="@color/white"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/LogotypePopular"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/LogotypePopular"
+            android:layout_width="256dp"
+            android:layout_height="96dp"
+            android:contentDescription="@string/logotype_album"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.0"
+            tools:srcCompat="@drawable/image_logotype" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ConstraintHeader"
+        app:layout_constraintVertical_bias="1.0">
+
+        <ImageView
+            android:id="@+id/AlbumImage1"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_1"
+            android:focusable="true"
+            app:layout_constraintBottom_toTopOf="@+id/AlbumImage6"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/image_album_1"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage2"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_2"
+            android:focusable="true"
+            app:layout_constraintBottom_toTopOf="@+id/AlbumImage7"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage3"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage1"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/image_album_2"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage3"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_3"
+            android:focusable="true"
+            app:layout_constraintBottom_toTopOf="@+id/AlbumImage8"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage4"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage2"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/image_album_3" />
+
+        <ImageView
+            android:id="@+id/AlbumImage4"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_4"
+            android:focusable="true"
+            app:layout_constraintBottom_toTopOf="@+id/AlbumImage9"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage5"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage3"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/image_album_4"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage5"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_5"
+            android:focusable="true"
+            app:layout_constraintBottom_toTopOf="@+id/AlbumImage10"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage4"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/image_album_5"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage6"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_6"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage7"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/AlbumImage1"
+            tools:srcCompat="@drawable/image_album_6"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage7"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_7"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage8"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage6"
+            app:layout_constraintTop_toBottomOf="@+id/AlbumImage2"
+            tools:srcCompat="@drawable/image_album_7"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage8"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_8"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage9"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage7"
+            app:layout_constraintTop_toBottomOf="@+id/AlbumImage3"
+            tools:srcCompat="@drawable/image_album_8" />
+
+        <ImageView
+            android:id="@+id/AlbumImage9"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_9"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/AlbumImage10"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage8"
+            app:layout_constraintTop_toBottomOf="@+id/AlbumImage4"
+            tools:srcCompat="@drawable/image_album_9"
+            tools:ignore="VisualLintBounds" />
+
+        <ImageView
+            android:id="@+id/AlbumImage10"
+            android:layout_width="128dp"
+            android:layout_height="128dp"
+            android:clickable="true"
+            android:contentDescription="@string/album_10"
+            android:focusable="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/AlbumImage9"
+            app:layout_constraintTop_toBottomOf="@+id/AlbumImage5"
+            tools:srcCompat="@drawable/image_album_10"
+            tools:ignore="VisualLintBounds" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

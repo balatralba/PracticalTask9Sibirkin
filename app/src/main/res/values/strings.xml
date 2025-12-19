@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Task9</string>
+
+    <!-- Вход -->
+    <string name="logotype">Логотип</string>
+    <string name="login_input">Логин</string>
+    <string name="password_input">Пароль</string>
+    <string name="sign_in_button">Войти</string>
+
+    <!-- Альбомы -->
+    <string name="header_album">Альбомы</string>
+    <string name="logotype_album">Логотип</string>
+    <string name="album_1">Альбом 1</string>
+    <string name="album_2">Альбом 2</string>
+    <string name="album_3">Альбом 3</string>
+    <string name="album_4">Альбом 4</string>
+    <string name="album_5">Альбом 5</string>
+    <string name="album_6">Альбом 6</string>
+    <string name="album_7">Альбом 7</string>
+    <string name="album_8">Альбом 8</string>
+    <string name="album_9">Альбом 9</string>
+    <string name="album_10">Альбом 10</string>
+
+    <!-- Популярное -->
+    <string name="header_popular">Самые популярные песни в 2025 году</string>
+    <string name="logotype_popular">Логотип</string>
+    <string name="author_1">Дайте танк (!)</string>
+    <string name="author_2">Кино</string>
+    <string name="author_3">Лёгкие</string>
+    <string name="author_4">Кирилл Устинов</string>
+    <string name="author_5">Bahroma</string>
+    <string name="author_6">Beautiful Boys</string>
+    <string name="author_7">Порнофильмы</string>
+    <string name="author_8">Диктофон</string>
+    <string name="image_1">См. рис. 1</string>
+    <string name="image_2">Последний герой</string>
+    <string name="image_3">Макси-сингл</string>
+    <string name="image_4">Поребрик</string>
+    <string name="image_5">Дом</string>
+    <string name="image_6">Найди меня</string>
+    <string name="image_7">В диапазоне между отчаянием и надеждой</string>
+    <string name="image_8">Жетокие романсы</string>
+    <string name="song_1">Спам</string>
+    <string name="song_2">Троллейбус</string>
+    <string name="song_3">Река</string>
+    <string name="song_4">Табачная лавка</string>
+    <string name="song_5">На Юг</string>
+    <string name="song_6">Нежная любовь</string>
+    <string name="song_7">В диапазоне</string>
+    <string name="song_8">Любопытно</string>
+    <string name="time_1">3:41</string>
+    <string name="time_2">2:53</string>
+    <string name="time_3">4:58</string>
+    <string name="time_4">2:48</string>
+    <string name="time_5">4:19</string>
+    <string name="time_6">3:16</string>
+    <string name="time_7">5:31</string>
+    <string name="time_8">3:45</string>
+
+    <!-- Караоке -->
+    <string name="header_play">Табачная лавка - Кирилл Устинов</string>
+    <string name="image_favorite">Любимое</string>
+    <string name="text_song">Время жить не расстоянием, а настоящим...</string>
+    <string name="logotype_play">Логотип</string>
+</resources>
